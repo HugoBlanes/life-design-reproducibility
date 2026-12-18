@@ -21,6 +21,7 @@ authors:
 
 version: "1.0.0"
 type: dataset
+date-released: 2026-12-18
 doi: "10.5281/zenodo.25228696"
 repository-code: "https://github.com/HugoBlanes/life-design-reproducibility"
 
