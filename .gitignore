@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# macOS
+.DS_Store
+
+# Bibliographic datasets
+/data/*.xlsx
+!/data/excluded_documents.xlsx
+/data/*.csv
+/data/*.bib
+
+# Generated analytical outputs
+/results/*
+!/results/README.md
