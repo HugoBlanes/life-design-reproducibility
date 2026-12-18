@@ -21,11 +21,10 @@ authors:
 
 version: "1.0.0"
 type: dataset
-date-released: 2026-12-15
 doi: "10.5281/zenodo.25228696"
-repository-code: "https://github.com/HugoBlanes/life-design-bibliometric-analysis"
+repository-code: "https://github.com/HugoBlanes/life-design-reproducibility"
 
-abstract: "Supporting data, Python scripts and methodological documentation for a bibliometric analysis of Life Design research (1990–2026)."
+abstract: "Python scripts, supplementary data and methodological documentation for a bibliometric analysis of Life Design research (1990–2026)."
 
 keywords:
   - "Life Design"
