@@ -1,0 +1,36 @@
+cff-version: 1.2.0
+message: "If you use this repository in your research, please cite it as follows."
+
+title: "Life Design: Bibliometric Analysis (1990–2026)"
+
+authors:
+  - family-names: "Blanes Giner"
+    given-names: "Hugo"
+    orcid: "https://orcid.org/0009-0004-1822-5248"
+    affiliation: "Universitat Politècnica de València"
+
+  - family-names: "Virgili i Gomà"
+    given-names: "Jordi"
+    orcid: "https://orcid.org/0000-0002-7144-7489"
+    affiliation: "Universitat de Lleida"
+
+  - family-names: "Sempere Ripoll"
+    given-names: "Silvia"
+    orcid: "https://orcid.org/0000-0001-8146-9537"
+    affiliation: "Universitat Politècnica de València"
+
+version: "1.0.0"
+type: dataset
+date-released: 2026-12-15
+doi: "10.5281/zenodo.25228696"
+repository-code: "https://github.com/HugoBlanes/life-design-bibliometric-analysis"
+
+abstract: "Supporting data, Python scripts and methodological documentation for a bibliometric analysis of Life Design research (1990–2026)."
+
+keywords:
+  - "Life Design"
+  - "Bibliometric analysis"
+  - "Career development"
+  - "Bibliometrix"
+  - "Python"
+  - "Research reproducibility"
