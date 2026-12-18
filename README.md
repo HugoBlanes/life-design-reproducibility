@@ -127,12 +127,13 @@ Citation metadata, including author names, institutional affiliations and ORCID 
 
 ## DOI and long-term preservation
 
-The repository is intended to be archived in Zenodo as version 1.0.0.
+Version 1.0.0 is associated with the following Zenodo DOI:
 
-Reserved DOI: `10.5281/zenodo.25228696`
+https://doi.org/10.5281/zenodo.25228696
 
-The DOI will become active upon publication of the Zenodo record.
+The DOI provides access to the archived version of
+the research reproducibility package upon publication.
 
 ## Repository status
 
-Version 1.0.0 — Under preparation for archival publication.
+Version 1.0.0
